@@ -1,0 +1,314 @@
+.memories-page {
+  min-height: 100vh;
+  background: #070b0c;
+  color: #f4f7f5;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.memories-hero {
+  min-height: 70vh;
+  padding: 170px 8vw 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  background:
+    radial-gradient(
+      circle at 75% 40%,
+      rgba(100, 180, 140, 0.12),
+      transparent 40%
+    );
+}
+
+.memories-label {
+  color: #b8e4ce;
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+.memories-hero h1 {
+  margin-top: 35px;
+  font-size: clamp(55px, 8vw, 115px);
+  font-weight: 400;
+  line-height: 0.9;
+  letter-spacing: -5px;
+}
+
+.memories-hero h1 em {
+  color: #b8e4ce;
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.memories-hero p {
+  max-width: 620px;
+  margin-top: 45px;
+  color: #96a39f;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* =========================
+   MEMORIES SECTION
+========================= */
+
+.memories-section {
+  padding: 160px 8vw;
+  background: #0c1213;
+  border-top: 1px solid rgba(184, 228, 206, 0.12);
+}
+
+.memories-index {
+  color: #b8e4ce;
+  font-size: 9px;
+  letter-spacing: 3px;
+  margin-bottom: 90px;
+}
+
+/* =========================
+   MEMORIES GRID
+========================= */
+
+.memories-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 70px 45px;
+}
+
+/* =========================
+   MEMORY CARD
+========================= */
+
+.memory-card {
+  position: relative;
+  min-width: 0;
+  padding-bottom: 35px;
+  border-bottom: 1px solid rgba(184, 228, 206, 0.15);
+}
+
+.memory-image {
+  width: 100%;
+  height: 360px;
+  overflow: hidden;
+  background: #0b1011;
+  border: 1px solid rgba(184, 228, 206, 0.15);
+}
+
+.memory-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.memory-card:hover .memory-image img {
+  transform: scale(1.04);
+}
+
+/* =========================
+   PHOTO PLACEHOLDER
+========================= */
+
+.memory-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #96a39f;
+  font-size: 13px;
+  letter-spacing: 2px;
+  opacity: 0.4;
+}
+
+/* =========================
+   MEMORY CONTENT
+========================= */
+
+.memory-content {
+  padding-top: 25px;
+  max-width: 620px;
+}
+
+.memory-date {
+  display: block;
+  margin-bottom: 12px;
+
+  color: #b8e4ce;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.memory-content h2 {
+  margin: 0 0 15px;
+
+  color: #f4f7f5;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.memory-content p {
+  margin: 0;
+
+  color: #96a39f;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* =========================
+   HOVER
+========================= */
+
+.memory-card {
+  transition:
+    transform 0.4s ease,
+    border-color 0.4s ease;
+}
+
+.memory-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(184, 228, 206, 0.35);
+}
+
+.memory-card:hover .memory-content h2 {
+  color: #b8e4ce;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+  .memories-hero {
+    padding: 130px 6vw 100px;
+  }
+
+  .memories-section {
+    padding: 120px 6vw;
+  }
+
+  .memories-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 50px 30px;
+  }
+
+  .memory-image {
+    height: 300px;
+  }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+  .memories-hero {
+    min-height: auto;
+    padding: 120px 6vw 90px;
+  }
+
+  .memories-hero h1 {
+    font-size: 55px;
+    letter-spacing: -3px;
+  }
+
+  .memories-hero p {
+    font-size: 15px;
+  }
+
+  .memories-section {
+    padding: 90px 6vw;
+  }
+
+  .memories-grid {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .memory-image {
+    height: 360px;
+  }
+
+  .memory-content h2 {
+    font-size: 26px;
+  }
+
+}
+.memory-images {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.memory-images .memory-image {
+  height: 360px;
+}
+
+@media (max-width: 600px) {
+  .memory-images {
+    grid-template-columns: 1fr;
+  }
+}
+/* =========================
+   FEATURED MEMORY
+   InSDB – ISD Joint Meeting
+========================= */
+
+.memory-card-featured {
+  grid-column: 1 / -1;
+}
+
+.memory-card-featured .memory-images {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.memory-card-featured .memory-image {
+  width: 100%;
+  height: 430px;
+}
+
+
+/* =========================
+   NORMAL MEMORY CARDS
+========================= */
+
+.memory-card:not(.memory-card-featured) {
+  width: 100%;
+}
+
+.memory-card:not(.memory-card-featured) .memory-image {
+  height: 360px;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+  .memory-card-featured {
+    grid-column: auto;
+  }
+
+  .memory-card-featured .memory-images {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .memory-card-featured .memory-image {
+    height: 360px;
+  }
+
+}

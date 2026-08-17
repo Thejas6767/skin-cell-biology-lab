@@ -1,0 +1,367 @@
+.join-page {
+  background: #070b0c;
+  color: #f4f7f5;
+}
+
+
+/* HERO */
+
+.join-hero {
+  min-height: 80vh;
+
+  padding: 170px 8vw 120px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  background:
+    radial-gradient(
+      circle at 75% 40%,
+      rgba(100, 180, 140, 0.13),
+      transparent 40%
+    );
+}
+
+
+.join-label,
+.join-index {
+  color: #b8e4ce;
+
+  font-size: 9px;
+
+  letter-spacing: 3px;
+}
+
+
+.join-hero h1 {
+  margin-top: 35px;
+
+  font-size: clamp(55px, 8vw, 115px);
+
+  line-height: 0.9;
+
+  font-weight: 400;
+
+  letter-spacing: -5px;
+}
+
+
+.join-hero h1 em,
+.join-content h2 em,
+.join-looking h2 em,
+.application-content h2 em,
+.join-end h2 em {
+  color: #b8e4ce;
+
+  font-family: "Playfair Display", serif;
+}
+
+
+.join-hero p {
+  max-width: 620px;
+
+  margin-top: 45px;
+
+  color: #96a39f;
+
+  font-size: 17px;
+
+  line-height: 1.8;
+}
+
+
+/* OPPORTUNITIES */
+
+.join-opportunities {
+  padding: 160px 8vw;
+
+  background: #0c1213;
+
+  display: grid;
+
+  grid-template-columns: 1fr 2fr;
+
+  gap: 70px;
+}
+
+
+.join-content {
+  max-width: 900px;
+}
+
+
+.join-content h2 {
+  font-size: clamp(50px, 6vw, 90px);
+
+  line-height: 0.95;
+
+  font-weight: 400;
+
+  letter-spacing: -4px;
+}
+
+
+.join-content > p {
+  max-width: 650px;
+
+  margin-top: 40px;
+
+  color: #96a39f;
+
+  line-height: 1.8;
+}
+
+
+/* POSITIONS */
+
+.position-list {
+  margin-top: 80px;
+
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+
+.position {
+  display: grid;
+
+  grid-template-columns: 60px 1fr 40px;
+
+  gap: 25px;
+
+  padding: 35px 0;
+
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+
+  align-items: center;
+
+  transition: 0.4s;
+}
+
+
+.position:hover {
+  padding-left: 15px;
+
+  border-bottom-color: rgba(184,228,206,0.4);
+}
+
+
+.position > span {
+  color: #b8e4ce;
+
+  font-size: 10px;
+
+  letter-spacing: 2px;
+}
+
+
+.position h3 {
+  font-size: 24px;
+
+  font-weight: 400;
+}
+
+
+.position p {
+  max-width: 600px;
+
+  margin-top: 12px;
+
+  color: #96a39f;
+
+  font-size: 13px;
+
+  line-height: 1.7;
+}
+
+
+.position-arrow {
+  color: #b8e4ce;
+
+  font-size: 24px;
+
+  transition: 0.3s;
+}
+
+
+.position:hover .position-arrow {
+  transform: translate(5px,-5px);
+}
+
+
+/* WHAT WE LOOK FOR */
+
+.join-looking {
+  padding: 170px 8vw;
+
+  display: grid;
+
+  grid-template-columns: 1fr 2fr;
+
+  gap: 70px;
+}
+
+
+.join-looking h2 {
+  font-size: clamp(50px, 6vw, 90px);
+
+  line-height: 0.95;
+
+  font-weight: 400;
+
+  letter-spacing: -4px;
+}
+
+
+.join-looking p {
+  max-width: 650px;
+
+  margin-top: 45px;
+
+  color: #96a39f;
+
+  font-size: 16px;
+
+  line-height: 1.9;
+}
+
+
+/* APPLICATION */
+
+.application {
+  padding: 160px 8vw;
+
+  background: #0c1213;
+
+  display: grid;
+
+  grid-template-columns: 1fr 2fr;
+
+  gap: 70px;
+}
+
+
+.application-content h2 {
+  font-size: clamp(50px, 6vw, 90px);
+
+  line-height: 0.95;
+
+  font-weight: 400;
+
+  letter-spacing: -4px;
+}
+
+
+.application-content p {
+  max-width: 600px;
+
+  margin: 40px 0;
+
+  color: #96a39f;
+
+  line-height: 1.8;
+}
+
+
+.application-button {
+  display: inline-block;
+
+  padding: 16px 25px;
+
+  background: #b8e4ce;
+
+  color: #07100b;
+
+  font-size: 11px;
+
+  letter-spacing: 1px;
+
+  transition: 0.3s;
+}
+
+
+.application-button:hover {
+  transform: translateY(-4px);
+
+  background: white;
+}
+
+
+/* END */
+
+.join-end {
+  padding: 180px 8vw;
+
+  text-align: center;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(80,150,110,0.14),
+      transparent 50%
+    );
+}
+
+
+.join-end span {
+  color: #b8e4ce;
+
+  font-size: 9px;
+
+  letter-spacing: 4px;
+}
+
+
+.join-end h2 {
+  margin-top: 40px;
+
+  font-size: clamp(50px,7vw,100px);
+
+  line-height: 0.95;
+
+  font-weight: 400;
+
+  letter-spacing: -4px;
+}
+
+
+/* MOBILE */
+
+@media(max-width:900px) {
+
+  .join-opportunities,
+  .join-looking,
+  .application {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+@media(max-width:600px) {
+
+  .join-hero,
+  .join-opportunities,
+  .join-looking,
+  .application,
+  .join-end {
+    padding-left: 6vw;
+    padding-right: 6vw;
+  }
+
+
+  .join-hero h1 {
+    font-size: 55px;
+  }
+
+
+  .position {
+    grid-template-columns: 40px 1fr;
+  }
+
+
+  .position-arrow {
+    display: none;
+  }
+
+}

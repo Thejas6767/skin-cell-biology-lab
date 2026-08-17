@@ -1,0 +1,190 @@
+.women-science-page {
+  min-height: 100vh;
+  background: #070b0c;
+  color: #f4f7f5;
+  padding: 160px 8vw 120px;
+}
+
+.women-science-post {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.women-science-label {
+  color: #b8e4ce;
+  font-size: 9px;
+  letter-spacing: 3px;
+  margin-bottom: 35px;
+}
+
+.women-science-post h1 {
+  margin: 0;
+  font-size: clamp(48px, 7vw, 90px);
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: -4px;
+}
+
+.women-science-post h1 em {
+  color: #b8e4ce;
+  font-family: Georgia, serif;
+}
+
+.women-science-author {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.women-science-author strong {
+  color: #b8e4ce;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.women-science-author span {
+  color: #96a39f;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.women-science-content {
+  margin-top: 85px;
+}
+
+.women-science-content p {
+  margin: 0 0 32px;
+  color: #c4ccc8;
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.women-science-content .opening-question {
+  padding-left: 25px;
+  border-left: 1px solid rgba(184, 228, 206, 0.4);
+  color: #b8e4ce;
+}
+
+.women-science-content .opening-question strong {
+  font-size: 20px;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .women-science-page {
+    padding: 120px 6vw 80px;
+  }
+
+  .women-science-post h1 {
+    font-size: 50px;
+    letter-spacing: -3px;
+  }
+
+  .women-science-content {
+    margin-top: 60px;
+  }
+
+  .women-science-content p {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+}
+.women-science-comments {
+  margin-top: 100px;
+  padding-top: 50px;
+  border-top: 1px solid rgba(184, 228, 206, 0.15);
+}
+
+.women-science-comments h2 {
+  margin: 0 0 15px;
+  color: #b8e4ce;
+  font-size: 28px;
+  font-weight: 400;
+}
+
+.women-science-comments > p {
+  color: #96a39f;
+  font-size: 13px;
+}
+
+.women-comment-form {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.women-comment-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: #b8e4ce;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.women-comment-form input,
+.women-comment-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 15px;
+  background: #0c1213;
+  border: 1px solid rgba(184, 228, 206, 0.18);
+  color: #f4f7f5;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+}
+
+.women-comment-form input:focus,
+.women-comment-form textarea:focus {
+  border-color: rgba(184, 228, 206, 0.5);
+}
+
+.women-comment-form textarea {
+  resize: vertical;
+}
+
+.women-comment-checkbox {
+  flex-direction: row !important;
+  align-items: flex-start;
+  gap: 10px !important;
+  color: #96a39f !important;
+  font-size: 11px !important;
+  line-height: 1.6;
+  letter-spacing: 0 !important;
+}
+
+.women-comment-checkbox input {
+  width: auto;
+  margin-top: 3px;
+}
+
+.women-comment-form button {
+  align-self: flex-start;
+  padding: 14px 25px;
+  background: #b8e4ce;
+  border: none;
+  color: #070b0c;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.women-comment-form button:hover {
+  opacity: 0.75;
+}
+.women-science-image {
+  width: 100%;
+  margin: 0 0 50px;
+}
+
+.women-science-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(184, 228, 206, 0.15);
+}
