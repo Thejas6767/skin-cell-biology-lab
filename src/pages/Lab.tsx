@@ -138,51 +138,50 @@ useEffect(() => {
           skin biology.
 
         </p>
-
+<div className="lab-hero-visual">
+  <div className="lab-hero-image"></div>
+</div>
       </section>
 
 
-      {/* LAB INTRO */}
+     {/* LAB INTRO */}
 
-      <section className="lab-intro">
+<section className="lab-intro">
 
-        <div className="lab-index">
-          01 / OUR LAB
-        </div>
+  <div className="lab-intro-visual">
+    <img
+      src={tissueImage}
+      alt="Human skin tissue under microscopy"
+    />
+  </div>
 
+  <div className="lab-intro-content">
 
-        <div className="lab-intro-content">
+    <div className="lab-index">
+      01 / OUR LAB
+    </div>
 
-          <h2>
+    <h2>
+      Studying life
+      <br />
+      at the <em>cellular scale.</em>
+    </h2>
 
-            Studying life
-            <br />
+    <p>
+      Our laboratory investigates how skin cells develop,
+      communicate and organize themselves to create a
+      functional biological barrier.
+    </p>
 
-            at the <em>cellular scale.</em>
+    <p>
+      We are particularly interested in the role of
+      intracellular organelles and molecular pathways
+      during skin development, regeneration and disease.
+    </p>
 
-          </h2>
+  </div>
 
-
-          <p>
-
-            Our laboratory investigates how skin cells develop,
-            communicate and organize themselves to create a
-            functional biological barrier.
-
-          </p>
-
-
-          <p>
-
-            We are particularly interested in the role of
-            intracellular organelles and molecular pathways
-            during skin development, regeneration and disease.
-
-          </p>
-
-        </div>
-
-      </section>
+</section>
 
 {/* LAB MEMBERS */}
 
@@ -305,7 +304,20 @@ useEffect(() => {
           ))}
 
         </div>
+<div className="lab-values-visual">
+  <img
+    src={cellImage}
+    alt="Human skin cells under microscopy"
+  />
 
+  <div className="lab-values-visual-caption">
+    <span>CELLULAR SCALE</span>
+    <p>
+      Understanding biology through observation,
+      experimentation and discovery.
+    </p>
+  </div>
+</div>
       </section>
 
 
@@ -448,130 +460,186 @@ useEffect(() => {
       </section>
       
       {/* OPPORTUNITIES */}
-              {/* RESEARCH AREAS */}
+    {/* RESEARCH AREAS */}
 
-        <section className="lab-research">
+<section className="lab-research">
 
-          <div className="lab-index">
-            05 / RESEARCH AREAS
-          </div>
+  <div className="lab-index">
+    05 / RESEARCH AREAS
+  </div>
 
-          <div className="research-heading">
+  <div className="research-heading">
 
-            <h2>
-              What we
-              <br />
-              <em>investigate.</em>
-            </h2>
+    <h2>
+      What we
+      <br />
+      <em>investigate.</em>
+    </h2>
 
-            <p>
-              Our research explores how skin cells communicate,
-              adapt and organize to maintain healthy tissue.
-            </p>
+    <p>
+      Our research explores how skin cells communicate,
+      adapt and organize to maintain healthy tissue.
+    </p>
 
-          </div>
+  </div>
 
-          <div className="research-grid">
-            <article
-  className={`research-card ${
+  <div className="research-grid">
+
+    {/* CARD 1 */}
+
+    <article
+  className={`research-card research-card-1 ${
     activeResearch === 1 ? "active" : ""
   }`}
-  onClick={() =>
-    setActiveResearch(
-      activeResearch === 1 ? null : 1
-    )
-  }
->
-  <span>01</span>
+      onClick={() =>
+        setActiveResearch(
+          activeResearch === 1 ? null : 1
+        )
+      }
+     
+    >
 
-  <h3>Cell Signalling</h3>
+      <span>01</span>
 
-  <p>
-    Understanding the molecular signals that control
-    skin-cell behaviour and communication.
-  </p>
+      <h3>Cell Signalling</h3>
 
-  {activeResearch === 1 && (
-    <div className="research-more">
       <p>
-        Explore how signalling pathways influence
-        communication between skin cells and regulate
-        their behaviour.
+        Understanding the molecular signals that control
+        skin-cell behaviour and communication.
       </p>
-    </div>
-  )}
-</article>
 
-<article
-  className={`research-card ${
-    activeResearch === 2 ? "active" : ""
-  }`}
-  onClick={() =>
-    setActiveResearch(
-      activeResearch === 2 ? null : 2
-    )
-  }
->
-  <span>02</span>
+      {activeResearch === 1 && (
+        <div className="research-more">
 
-  <h3>Cellular Identity</h3>
+        
 
-  <p>
-    Investigating how skin cells maintain their identity
-    and respond to changes in their environment.
-  </p>
+          <p>
+            Explore how signalling pathways influence
+            communication between skin cells and regulate
+            their behaviour.
+          </p>
 
-  {activeResearch === 2 && (
-    <div className="research-more">
+        </div>
+      )}
+
+    </article>
+
+
+    {/* CARD 2 */}
+
+    <article
+      className={`research-card research-card-2 ${
+  activeResearch === 2 ? "active" : ""
+}`}
+      onClick={() =>
+        setActiveResearch(
+          activeResearch === 2 ? null : 2
+        )
+      }
+    >
+
+      <span>02</span>
+
+      <h3>Cellular Identity</h3>
+
       <p>
-        Explore how skin cells maintain their identity
-        and adapt to changes in their environment.
+        Investigating how skin cells maintain their identity
+        and respond to changes in their environment.
       </p>
-    </div>
-  )}
-</article>
 
-<article
-  className={`research-card ${
+      {activeResearch === 2 && (
+        <div className="research-more">
+
+         
+
+          <p>
+            Explore how skin cells maintain their identity
+            and adapt to changes in their environment.
+          </p>
+
+        </div>
+      )}
+
+    </article>
+
+
+    {/* CARD 3 */}
+
+    <article
+  className={`research-card research-card-3 ${
     activeResearch === 3 ? "active" : ""
   }`}
-  onClick={() =>
-    setActiveResearch(
-      activeResearch === 3 ? null : 3
-    )
-  }
->
-  <span>03</span>
+      onClick={() =>
+        setActiveResearch(
+          activeResearch === 3 ? null : 3
+        )
+      }
+    >
 
-  <h3>Tissue Organization</h3>
+      <span>03</span>
 
-  <p>
-    Exploring how individual cells organize into
-    functional skin tissue and maintain the barrier.
-  </p>
+      <h3>Tissue Organization</h3>
 
-  {activeResearch === 3 && (
-    <div className="research-more">
       <p>
-        Explore how individual skin cells work together
-        to form organized and functional tissue.
+        Exploring how individual cells organize into
+        functional skin tissue and maintain the barrier.
       </p>
-    </div>
-  )}
-</article>
 
-            <article className="research-card">
-              <span>04</span>
-              <h3>Skin Regeneration</h3>
-              <p>
-                Studying cellular processes involved in tissue
-                maintenance, repair and regeneration.
-              </p>
-            </article>
+      {activeResearch === 3 && (
+        <div className="research-more">
 
-          </div>
+         
+          <p>
+            Explore how individual skin cells work together
+            to form organized and functional tissue.
+          </p>
 
-        </section>
+        </div>
+      )}
+
+    </article>
+
+
+    {/* CARD 4 */}
+
+   <article
+  className={`research-card research-card-4 ${
+    activeResearch === 4 ? "active" : ""
+  }`}
+      onClick={() =>
+        setActiveResearch(
+          activeResearch === 4 ? null : 4
+        )
+      }
+    >
+
+      <span>04</span>
+
+      <h3>Skin Regeneration</h3>
+
+      <p>
+        Studying cellular processes involved in tissue
+        maintenance, repair and regeneration.
+      </p>
+
+      {activeResearch === 4 && (
+        <div className="research-more">
+
+        
+
+          <p>
+            Explore the cellular processes that contribute
+            to tissue maintenance, repair and regeneration.
+          </p>
+
+        </div>
+      )}
+
+    </article>
+
+  </div>
+
+</section>
 
       <section className="lab-opportunities">
 
@@ -618,7 +686,9 @@ useEffect(() => {
       {/* END */}
 
       <section id="join" className="lab-end">
-
+<div className="lab-end-decoration">
+  <span>07</span>
+</div>
         <span>
           SKIN CELL BIOLOGY LAB
         </span>

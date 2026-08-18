@@ -1036,15 +1036,18 @@
 
 /* Tablet */
 @media (max-width: 1000px) {
-  .members-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 60px 30px;
+
+  .lab-hero-visual {
+    right: -80px;
+    width: 430px;
+    height: 560px;
   }
 
-  .member-image {
-    width: 100%;
-    max-width: 300px;
+  .lab-hero-image {
+    width: 360px;
+    height: 500px;
   }
+
 }
 
 /* Mobile */
@@ -1403,18 +1406,22 @@
 }
 
 @media (max-width: 700px) {
-  .research-heading {
-    grid-template-columns: 1fr;
-    gap: 30px;
+
+  .lab-hero-visual {
+    right: -130px;
+    top: 65%;
+
+    width: 360px;
+    height: 500px;
+
+    opacity: 0.45;
   }
 
-  .research-grid {
-    grid-template-columns: 1fr;
+  .lab-hero-image {
+    width: 300px;
+    height: 420px;
   }
 
-  .research-card:nth-child(odd) {
-    border-right: none;
-  }
 }
 .research-card {
   cursor: pointer;
@@ -1498,4 +1505,926 @@
 
 .member-info h3 {
   transition: color 0.3s ease;
+}
+/* =========================================
+   LAB HERO VISUAL
+========================================= */
+
+.lab-hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.lab-hero-visual {
+  position: absolute;
+
+  right: 5vw;
+  top: 50%;
+
+  width: 520px;
+  height: 520px;
+
+  transform: translateY(-50%);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  pointer-events: none;
+
+  z-index: 0;
+}
+
+.lab-hero-image {
+  width: 430px;
+  height: 540px;
+
+  border-radius: 4px;
+
+  background-image:
+    linear-gradient(
+      135deg,
+      rgba(6, 10, 11, 0.18),
+      rgba(6, 10, 11, 0.48)
+    ),
+    url("/src/assets/approach/cell.jpg");
+
+  background-size: cover;
+  background-position: center;
+
+  border: 1px solid rgba(184, 228, 206, 0.18);
+
+  box-shadow:
+    0 0 100px rgba(100, 180, 140, 0.12);
+
+  opacity: 0.72;
+
+  transition:
+    transform 0.8s ease,
+    opacity 0.8s ease,
+    filter 0.8s ease;
+}
+
+.lab-hero > *:not(.lab-hero-visual) {
+  position: relative;
+  z-index: 2;
+}
+@media (max-width: 1000px) {
+
+  .lab-hero-visual {
+    right: -120px;
+
+    width: 500px;
+    height: 600px;
+  }
+
+  .lab-hero-image {
+    width: 400px;
+    height: 400px;
+  }
+
+}
+
+@media (max-width: 700px) {
+
+  .lab-hero-visual {
+    right: -160px;
+    top: 62%;
+
+    width: 400px;
+    height: 400px;
+
+    opacity: 0.45;
+  }
+
+  .lab-hero-image {
+    width: 350px;
+    height: 350px;
+  }
+
+}
+/* LAB HERO IMAGE EFFECT */
+
+.lab-hero-image {
+  transition:
+    transform 0.8s ease,
+    opacity 0.8s ease,
+    filter 0.8s ease;
+}
+
+.lab-hero:hover .lab-hero-image {
+  transform: scale(1.025);
+
+  opacity: 0.82;
+
+  filter:
+    brightness(1.05)
+    contrast(1.03);
+}
+/* =========================================
+   LAB INTRO VISUAL
+========================================= */
+
+/* =========================================
+   LAB INTRO — IMAGE + TEXT
+========================================= */
+
+.lab-intro {
+  padding: 160px 8vw;
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 90px;
+
+  align-items: center;
+
+  background: #0c1213;
+}
+
+.lab-intro-visual {
+  width: 100%;
+  height: 560px;
+
+  overflow: hidden;
+
+  border: 1px solid rgba(184, 228, 206, 0.14);
+
+  background: #0b1011;
+}
+
+.lab-intro-visual img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  display: block;
+
+  opacity: 0.8;
+
+  transition:
+    transform 0.8s ease,
+    opacity 0.8s ease,
+    filter 0.8s ease;
+}
+
+.lab-intro-visual:hover img {
+  transform: scale(1.04);
+
+  opacity: 0.92;
+
+  filter:
+    brightness(1.05)
+    contrast(1.03);
+}
+
+.lab-intro-content {
+  max-width: 650px;
+}
+
+.lab-intro-content .lab-index {
+  margin-bottom: 35px;
+}
+.lab-intro-visual::after {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(7, 11, 12, 0.55),
+      transparent 55%,
+      rgba(7, 11, 12, 0.25)
+    );
+
+  pointer-events: none;
+}
+@media (max-width: 900px) {
+
+  .lab-intro {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .lab-intro-visual {
+    height: 400px;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .lab-intro {
+    padding-left: 6vw;
+    padding-right: 6vw;
+  }
+
+  .lab-intro-visual {
+    height: 320px;
+  }
+
+}
+.lab-intro-visual img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  display: block;
+
+  opacity: 0.78;
+
+  transition:
+    transform 0.8s ease,
+    opacity 0.8s ease,
+    filter 0.8s ease;
+}
+
+.lab-intro-visual:hover img {
+  transform: scale(1.035);
+
+  opacity: 0.9;
+
+  filter:
+    brightness(1.05)
+    contrast(1.03);
+}
+@media (max-width: 700px) {
+
+  .lab-intro-visual {
+    height: 280px;
+    margin-top: 55px;
+  }
+
+}
+/* =========================================
+   HOW WE WORK — VISUAL
+========================================= */
+
+.lab-values-visual {
+  position: relative;
+
+  width: 100%;
+  height: 430px;
+
+  margin-top: 90px;
+
+  overflow: hidden;
+
+  border: 1px solid rgba(184, 228, 206, 0.14);
+
+  background: #0b1011;
+}
+
+.lab-values-visual img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  display: block;
+
+  opacity: 0.72;
+
+  transition:
+    transform 0.8s ease,
+    opacity 0.8s ease,
+    filter 0.8s ease;
+}
+
+.lab-values-visual::after {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(7, 11, 12, 0.75),
+      rgba(7, 11, 12, 0.2) 60%,
+      rgba(7, 11, 12, 0.55)
+    );
+
+  pointer-events: none;
+}
+
+.lab-values-visual:hover img {
+  transform: scale(1.035);
+
+  opacity: 0.88;
+
+  filter:
+    brightness(1.05)
+    contrast(1.03);
+}
+
+/* CAPTION */
+
+.lab-values-visual-caption {
+  position: absolute;
+
+  left: 45px;
+  bottom: 40px;
+
+  z-index: 2;
+
+  max-width: 420px;
+}
+
+.lab-values-visual-caption span {
+  color: #b8e4ce;
+
+  font-size: 9px;
+
+  letter-spacing: 4px;
+}
+
+.lab-values-visual-caption p {
+  margin-top: 15px;
+
+  color: #f4f7f5;
+
+  font-size: 22px;
+
+  line-height: 1.35;
+  
+}
+@media (max-width: 600px) {
+
+  .lab-values-visual {
+    height: 300px;
+
+    margin-top: 60px;
+  }
+
+  .lab-values-visual-caption {
+    left: 25px;
+    bottom: 25px;
+
+    right: 25px;
+  }
+
+  .lab-values-visual-caption p {
+    font-size: 17px;
+  }
+
+}
+/* =========================================
+   OUR APPROACH — PREMIUM TIMELINE
+========================================= */
+
+.scale-line {
+  transition: opacity 0.4s ease;
+}
+
+.scale-item strong {
+  transition:
+    color 0.3s ease,
+    letter-spacing 0.3s ease;
+}
+
+.scale-item:hover strong {
+  color: #b8e4ce;
+  letter-spacing: 3px;
+}
+
+.scale-item p {
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.scale-item:hover p {
+  color: #f4f7f5;
+  transform: translateX(4px);
+}
+
+/* glowing connection line */
+
+.scale-line::before {
+  transition:
+    background 0.5s ease,
+    box-shadow 0.5s ease;
+}
+
+.scale-line:hover::before {
+  background: rgba(184, 228, 206, 0.45);
+
+  box-shadow:
+    0 0 12px rgba(184, 228, 206, 0.12);
+}
+.scale-item::after {
+  content: "";
+
+  position: absolute;
+
+  top: 3px;
+  left: 0;
+
+  width: 15px;
+  height: 15px;
+
+  border-radius: 50%;
+
+  border: 1px solid rgba(184, 228, 206, 0.5);
+
+  transform: scale(1);
+
+  opacity: 0;
+
+  transition:
+    transform 0.4s ease,
+    opacity 0.4s ease;
+}
+
+.scale-item:hover::after {
+  transform: scale(2.1);
+  opacity: 0.35;
+}
+/* =========================================
+   RESEARCH CARDS — IMAGE SLICES
+========================================= */
+
+.research-card {
+  position: relative;
+  overflow: hidden;
+
+  background-repeat: no-repeat;
+  background-size: 400% 100%;
+
+  background-blend-mode: normal;
+
+  isolation: isolate;
+}
+
+/* Dark overlay */
+
+.research-card::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background: rgba(7, 11, 12, 0.82);
+
+  z-index: -1;
+
+  transition:
+    background 0.4s ease;
+}
+
+/* Each card receives one quarter of the image */
+
+.research-card-1 {
+  background-position: 0% center;
+}
+
+.research-card-2 {
+  background-position: 33.333% center;
+}
+
+.research-card-3 {
+  background-position: 66.666% center;
+}
+
+.research-card-4 {
+  background-position: 100% center;
+}
+
+/* Reveal the image slightly on hover */
+
+.research-card:hover::before {
+  background: rgba(7, 11, 12, 0.68);
+}
+
+/* Keep card content above image */
+
+.research-card > * {
+  position: relative;
+  z-index: 2;
+}
+.research-card.active::before {
+  background: rgba(7, 11, 12, 0.58);
+}
+/* =========================================
+   RESEARCH AREAS — MOLECULE IMAGE SLICES
+========================================= */
+
+.research-card {
+  position: relative;
+  overflow: hidden;
+
+  background-repeat: no-repeat;
+  background-size: 400% 100%;
+  background-color: #071012;
+
+  isolation: isolate;
+}
+
+/* Dark layer over the image */
+
+.research-card::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background: rgba(5, 10, 12, 0.78);
+
+  z-index: -1;
+
+  transition: background 0.4s ease;
+}
+
+/* Four different portions of molecule.jpg */
+
+.research-card-1 {
+  background-position: 0% center;
+}
+
+.research-card-2 {
+  background-position: 33.333% center;
+}
+
+.research-card-3 {
+  background-position: 66.666% center;
+}
+
+.research-card-4 {
+  background-position: 100% center;
+}
+
+/* Hover */
+
+.research-card:hover::before {
+  background: rgba(5, 10, 12, 0.62);
+}
+
+/* Active/open card */
+
+.research-card.active::before {
+  background: rgba(5, 10, 12, 0.55);
+}
+
+/* Keep text above image */
+
+.research-card > * {
+  position: relative;
+  z-index: 2;
+}
+/* =========================================
+   RESEARCH CARD MOLECULE BACKGROUNDS
+========================================= */
+
+.research-card {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.research-card-bg {
+  position: absolute;
+  inset: 0;
+
+  overflow: hidden;
+
+  z-index: -2;
+}
+
+.research-card-bg img {
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 400%;
+  height: 100%;
+
+  max-width: none;
+
+  object-fit: cover;
+
+  opacity: 0.35;
+
+  transition:
+    transform 0.6s ease,
+    opacity 0.6s ease;
+}
+
+/* FOUR PARTS OF THE SAME MOLECULE IMAGE */
+
+.research-card-1 .research-card-bg img {
+  transform: translateX(0);
+}
+
+.research-card-2 .research-card-bg img {
+  transform: translateX(-25%);
+}
+
+.research-card-3 .research-card-bg img {
+  transform: translateX(-50%);
+}
+
+.research-card-4 .research-card-bg img {
+  transform: translateX(-75%);
+}
+
+/* DARK OVERLAY */
+
+.research-card::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background: rgba(5, 10, 12, 0.68);
+
+  z-index: -1;
+
+  transition: background 0.4s ease;
+}
+
+/* HOVER */
+
+.research-card:hover::before {
+  background: rgba(5, 10, 12, 0.52);
+}
+
+.research-card:hover .research-card-bg img {
+  opacity: 0.5;
+}
+
+/* ACTIVE CARD */
+
+.research-card.active::before {
+  background: rgba(5, 10, 12, 0.48);
+}
+
+.research-card.active .research-card-bg img {
+  opacity: 0.55;
+}
+/* =========================================
+   RESEARCH CARDS - MOLECULAR PATHWAYS IMAGE
+========================================= */
+
+.research-card {
+  position: relative;
+  overflow: hidden;
+
+  background-image: url("/src/assets/approach/molecule.jpg");
+  background-repeat: no-repeat;
+
+  background-size: 200% 200%;
+
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease;
+}
+
+/* 01 - TOP LEFT */
+
+.research-card-1 {
+  background-position: left top;
+}
+
+/* 02 - TOP RIGHT */
+
+.research-card-2 {
+  background-position: right top;
+}
+
+/* 03 - BOTTOM LEFT */
+
+.research-card-3 {
+  background-position: left bottom;
+}
+
+/* 04 - BOTTOM RIGHT */
+
+.research-card-4 {
+  background-position: right bottom;
+}
+
+
+/* DARK OVERLAY */
+
+.research-card::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background: rgba(7, 11, 12, 0.72);
+
+  z-index: 0;
+
+  transition:
+    background 0.35s ease;
+}
+
+
+/* KEEP TEXT ABOVE IMAGE */
+
+.research-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+
+/* HOVER */
+
+.research-card:hover::before {
+  background: rgba(7, 11, 12, 0.55);
+}
+
+
+/* ACTIVE CARD */
+
+.research-card.active::before {
+  background: rgba(7, 11, 12, 0.48);
+}
+/* RESEARCH AREAS - MOBILE */
+
+@media (max-width: 700px) {
+
+  .research-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .research-card {
+    min-height: 260px;
+    padding: 30px 25px;
+  }
+
+  .research-card:nth-child(odd) {
+    border-right: none;
+  }
+
+}
+/* =========================================
+   OPPORTUNITIES - BACKGROUND IMAGE
+========================================= */
+
+.lab-opportunities {
+  position: relative;
+  overflow: hidden;
+
+  min-height: 520px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  isolation: isolate;
+}
+
+.opportunities-bg {
+  position: absolute;
+  inset: 0;
+
+  z-index: -2;
+
+  overflow: hidden;
+}
+
+.opportunities-bg img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  opacity: 0.38;
+
+  transform: scale(1.03);
+
+  transition:
+    transform 1s ease,
+    opacity 0.8s ease;
+}
+
+/* Dark overlay */
+
+.lab-opportunities::after {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(7, 11, 12, 0.94),
+      rgba(7, 11, 12, 0.72),
+      rgba(7, 11, 12, 0.88)
+    );
+
+  z-index: -1;
+
+  pointer-events: none;
+}
+
+/* Keep content above image */
+
+.lab-opportunities > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Subtle movement */
+
+.lab-opportunities:hover .opportunities-bg img {
+  transform: scale(1.06);
+  opacity: 0.45;
+}
+/* =========================================
+   FINAL LAB SECTION — 07 DECORATION
+========================================= */
+
+.lab-end {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.lab-end-decoration {
+  position: absolute;
+
+  right: 7vw;
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  z-index: -1;
+
+  pointer-events: none;
+}
+
+.lab-end-decoration span {
+  display: block;
+
+  font-size: clamp(180px, 28vw, 420px);
+
+  line-height: 0.8;
+
+  font-weight: 300;
+
+  color: rgba(184, 228, 206, 0.035);
+
+  letter-spacing: -15px;
+
+  user-select: none;
+}
+
+/* subtle glow behind the number */
+
+.lab-end::after {
+  content: "";
+
+  position: absolute;
+
+  width: 500px;
+  height: 500px;
+
+  right: -180px;
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  border-radius: 50%;
+
+  background: rgba(184, 228, 206, 0.035);
+
+  filter: blur(80px);
+
+  z-index: -2;
+
+  pointer-events: none;
+}
+@media (max-width: 700px) {
+
+  .lab-end-decoration {
+    right: -20px;
+    top: 45%;
+  }
+
+  .lab-end-decoration span {
+    font-size: 190px;
+    letter-spacing: -8px;
+  }
+
+  .lab-end::after {
+    width: 300px;
+    height: 300px;
+
+    right: -140px;
+  }
+
 }

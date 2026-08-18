@@ -1,11 +1,13 @@
 import { Helmet } from "react-helmet-async";
 import "../App.css";
 import heroImage from "../assets/skin-cell.png";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 function Home() {
     const researchRef = useRef<HTMLElement | null>(null);
   
-
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [message, setMessage] = useState("");
   useEffect(() => {
     const section = researchRef.current;
 
@@ -485,30 +487,52 @@ function Home() {
     <div className="form-field">
       <label>Name</label>
       <input
-        type="text"
-        placeholder="Your name"
-      />
+  type="text"
+  placeholder="Your name"
+  value={name}
+  onChange={(e) => setName(e.target.value)}
+/>
     </div>
 
     <div className="form-field">
       <label>Email</label>
       <input
-        type="email"
-        placeholder="Your email"
-      />
+  type="email"
+  placeholder="Your email"
+  value={email}
+  onChange={(e) => setEmail(e.target.value)}
+/>
     </div>
 
     <div className="form-field">
       <label>Message</label>
-      <textarea
-        rows={6}
-        placeholder="What would you like to say?"
-      ></textarea>
+     <textarea
+  rows={6}
+  placeholder="What would you like to say?"
+  value={message}
+  onChange={(e) => setMessage(e.target.value)}
+></textarea>
     </div>
 
-    <button type="button" className="contact-submit">
-      Send Message →
-    </button>
+    <button
+  type="button"
+  className="contact-submit"
+  onClick={() => {
+    const subject = `Website Contact - ${name}`;
+
+    const body = `Name: ${name}
+
+Email: ${email}
+
+Message:
+${message}`;
+
+    window.location.href =
+      `mailto:smahanty@ggn.amity.edu?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  }}
+>
+  Send Message →
+</button>
 
   </div>
 

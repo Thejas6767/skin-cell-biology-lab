@@ -3105,3 +3105,950 @@ footer:hover > div {
   box-shadow:
     0 18px 45px rgba(0, 0, 0, 0.18);
 }
+/* =========================================
+   RESEARCH APPROACHES
+========================================= */
+
+.research-approaches {
+  padding: 160px 8vw;
+  background: #0b1112;
+  border-top: 1px solid rgba(184, 228, 206, 0.08);
+}
+
+.approaches-heading {
+  margin-top: 45px;
+
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 80px;
+
+  align-items: end;
+}
+
+.approaches-heading h2 {
+  font-size: clamp(50px, 6vw, 90px);
+  line-height: 0.95;
+  font-weight: 400;
+  letter-spacing: -4px;
+}
+
+.approaches-heading h2 em {
+  font-family: "Playfair Display", serif;
+  color: #b8e4ce;
+  font-weight: 400;
+}
+
+.approaches-heading p {
+  max-width: 500px;
+  color: #96a39f;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.approaches-grid {
+  margin-top: 90px;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+
+  background: rgba(184, 228, 206, 0.12);
+}
+
+.approach-card {
+  min-height: 280px;
+
+  padding: 35px;
+
+  background: #0b1112;
+
+  position: relative;
+  overflow: hidden;
+
+  transition:
+    transform 0.4s ease,
+    background 0.4s ease;
+}
+
+.approach-card > span {
+  color: #b8e4ce;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.approach-card h3 {
+  margin-top: 70px;
+
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.approach-card p {
+  max-width: 430px;
+
+  margin-top: 20px;
+
+  color: #96a39f;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.approach-card::after {
+  content: "";
+
+  position: absolute;
+  left: 0;
+  bottom: 0;
+
+  width: 0;
+  height: 2px;
+
+  background: #b8e4ce;
+
+  transition: width 0.4s ease;
+}
+
+.approach-card:hover {
+  background: rgba(184, 228, 206, 0.035);
+  transform: translateY(-4px);
+}
+
+.approach-card:hover::after {
+  width: 100%;
+}
+/* RESEARCH APPROACHES — MOBILE */
+
+@media (max-width: 800px) {
+
+  .research-approaches {
+    padding: 110px 6vw;
+  }
+
+  .approaches-heading {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .approaches-heading h2 {
+    font-size: 52px;
+    letter-spacing: -3px;
+  }
+
+  .approaches-grid {
+    grid-template-columns: 1fr;
+    margin-top: 60px;
+  }
+
+  .approach-card {
+    min-height: 250px;
+  }
+
+}
+/* =========================================
+   QUESTIONS WE ASK
+========================================= */
+
+.research-questions {
+  padding: 160px 8vw;
+  background: #020506;
+  border-top: 1px solid rgba(184, 228, 206, 0.08);
+}
+
+.questions-intro {
+  margin-top: 45px;
+
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 80px;
+
+  align-items: end;
+}
+
+.questions-intro h2 {
+  font-size: clamp(50px, 6vw, 90px);
+  line-height: 0.95;
+  font-weight: 400;
+  letter-spacing: -4px;
+}
+
+.questions-intro h2 em {
+  font-family: "Playfair Display", serif;
+  color: #b8e4ce;
+  font-weight: 400;
+}
+
+.questions-intro p {
+  max-width: 500px;
+  color: #96a39f;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.questions-list {
+  margin-top: 100px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.question-item {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+
+  align-items: center;
+
+  padding: 42px 0;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+  transition:
+    padding-left 0.4s ease,
+    border-color 0.4s ease;
+}
+
+.question-item span {
+  color: #b8e4ce;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.question-item h3 {
+  font-size: clamp(24px, 3vw, 38px);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -1px;
+
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.question-item:hover {
+  padding-left: 15px;
+  border-color: rgba(184, 228, 206, 0.35);
+}
+
+.question-item:hover h3 {
+  color: #b8e4ce;
+  transform: translateX(5px);
+}
+/* QUESTIONS WE ASK — MOBILE */
+
+@media (max-width: 800px) {
+
+  .research-questions {
+    padding: 110px 6vw;
+  }
+
+  .questions-intro {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .questions-intro h2 {
+    font-size: 52px;
+    letter-spacing: -3px;
+  }
+
+  .questions-list {
+    margin-top: 65px;
+  }
+
+  .question-item {
+    grid-template-columns: 45px 1fr;
+    gap: 15px;
+    padding: 30px 0;
+  }
+
+  .question-item h3 {
+    font-size: 24px;
+  }
+
+  .question-item h3 br {
+    display: none;
+  }
+
+}
+/* =========================================
+   PREMIUM SCIENTIFIC BACKGROUND
+========================================= */
+
+.research-science-visual {
+  min-height: 720px;
+
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  padding: 150px 8vw;
+
+  overflow: hidden;
+
+  background: #020506;
+}
+
+.science-visual-bg {
+  position: absolute;
+  inset: 0;
+
+  background-image: url("/images/skin-cell-microscopy.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+
+  transform: scale(1.03);
+
+  z-index: 0;
+
+  transition: transform 1.2s ease;
+}
+
+.research-science-visual:hover
+.science-visual-bg {
+  transform: scale(1.06);
+}
+
+.science-visual-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(2, 5, 6, 0.95) 0%,
+      rgba(2, 5, 6, 0.78) 45%,
+      rgba(2, 5, 6, 0.42) 100%
+    );
+
+  z-index: 1;
+}
+
+.science-visual-content {
+  position: relative;
+
+  z-index: 2;
+
+  max-width: 700px;
+}
+
+.science-visual-content > span {
+  color: #b8e4ce;
+
+  font-size: 9px;
+  letter-spacing: 4px;
+}
+
+.science-visual-content h2 {
+  margin-top: 35px;
+
+  font-size: clamp(50px, 6vw, 85px);
+
+  line-height: 0.95;
+
+  font-weight: 400;
+
+  letter-spacing: -4px;
+}
+
+.science-visual-content h2 em {
+  font-family: "Playfair Display", serif;
+
+  color: #b8e4ce;
+
+  font-weight: 400;
+}
+
+.science-visual-content p {
+  max-width: 520px;
+
+  margin-top: 40px;
+
+  color: #c0cbc6;
+
+  font-size: 15px;
+
+  line-height: 1.9;
+}
+
+.science-visual-meta {
+  margin-top: 45px;
+
+  display: flex;
+
+  gap: 25px;
+
+  flex-wrap: wrap;
+}
+
+.science-visual-meta span {
+  padding-bottom: 8px;
+
+  border-bottom: 1px solid
+    rgba(184, 228, 206, 0.3);
+
+  color: #b8e4ce;
+
+  font-size: 8px;
+
+  letter-spacing: 3px;
+}
+@media (max-width: 600px) {
+
+  .research-science-visual {
+    min-height: 650px;
+
+    padding: 100px 6vw;
+  }
+
+  .science-visual-overlay {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(2, 5, 6, 0.94),
+        rgba(2, 5, 6, 0.65)
+      );
+  }
+
+  .science-visual-content h2 {
+    font-size: 50px;
+    letter-spacing: -3px;
+  }
+
+  .science-visual-content p {
+    font-size: 14px;
+  }
+
+}
+/* SCIENTIFIC VISUAL — MOBILE */
+
+@media (max-width: 900px) {
+
+  .research-science-visual {
+    grid-template-columns: 1fr;
+
+    padding: 100px 6vw;
+
+    gap: 60px;
+  }
+
+  .science-visual-image {
+    height: 450px;
+  }
+
+  .science-visual-content {
+    max-width: 100%;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .research-science-visual {
+    padding: 90px 6vw;
+  }
+
+  .science-visual-image {
+    height: 320px;
+  }
+
+  .science-visual-content h2 {
+    font-size: 50px;
+    letter-spacing: -3px;
+  }
+
+  .science-visual-content p {
+    font-size: 14px;
+  }
+
+}
+.science-image-credit {
+  position: absolute;
+
+  right: 8vw;
+  bottom: 25px;
+
+  z-index: 3;
+
+  color: rgba(244, 247, 245, 0.55);
+
+  font-size: 8px;
+  letter-spacing: 0.5px;
+}
+@media (max-width: 600px) {
+
+  .science-image-credit {
+    right: 6vw;
+    bottom: 18px;
+
+    font-size: 7px;
+  }
+
+}
+/* =========================================
+   RESEARCH FINAL CTA
+========================================= */
+
+.research-final-cta {
+  min-height: 600px;
+
+  padding: 150px 8vw;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(80, 150, 110, 0.16),
+      transparent 55%
+    );
+
+  border-top: 1px solid rgba(184, 228, 206, 0.08);
+}
+
+.research-final-cta > span {
+  color: #b8e4ce;
+
+  font-size: 9px;
+  letter-spacing: 4px;
+}
+
+.research-final-cta h2 {
+  margin-top: 35px;
+
+  font-size: clamp(60px, 8vw, 110px);
+
+  line-height: 0.9;
+
+  font-weight: 400;
+
+  letter-spacing: -5px;
+}
+
+.research-final-cta h2 em {
+  font-family: "Playfair Display", serif;
+
+  color: #b8e4ce;
+
+  font-weight: 400;
+}
+
+.research-final-cta p {
+  max-width: 500px;
+
+  margin-top: 35px;
+
+  color: #96a39f;
+
+  font-size: 15px;
+
+  line-height: 1.8;
+}
+
+.research-cta-button {
+  margin-top: 40px;
+
+  padding: 15px 25px;
+
+  border: 1px solid rgba(184, 228, 206, 0.3);
+
+  color: #b8e4ce;
+
+  font-size: 10px;
+
+  letter-spacing: 2px;
+
+  transition:
+    background 0.35s ease,
+    color 0.35s ease,
+    transform 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.research-cta-button:hover {
+  background: #b8e4ce;
+
+  color: #07100b;
+
+  border-color: #b8e4ce;
+
+  transform: translateY(-4px);
+}
+@media (max-width: 600px) {
+
+  .research-final-cta {
+    min-height: 500px;
+
+    padding: 100px 6vw;
+  }
+
+  .research-final-cta h2 {
+    font-size: 58px;
+    letter-spacing: -3px;
+  }
+
+  .research-final-cta p {
+    font-size: 14px;
+  }
+
+}
+/* =========================================
+   RESEARCH HERO VISUAL
+========================================= */
+
+.research-hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.research-hero-visual {
+  position: absolute;
+
+  right: 5vw;
+  top: 50%;
+
+  width: 520px;
+  height: 520px;
+
+  transform: translateY(-50%);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  pointer-events: none;
+
+  z-index: 0;
+}
+
+.research-hero-image {
+  width: 460px;
+  height: 460px;
+
+  border-radius: 50%;
+
+  background-image:
+    linear-gradient(
+      135deg,
+      rgba(6, 10, 11, 0.15),
+      rgba(6, 10, 11, 0.45)
+    ),
+    url("/images/skin-cell-microscopy.jpg");
+
+  background-size: cover;
+  background-position: center;
+
+  border: 1px solid rgba(184, 228, 206, 0.18);
+
+  box-shadow:
+    0 0 100px rgba(100, 180, 140, 0.12);
+
+  opacity: 0.75;
+
+  transition:
+    transform 0.8s ease,
+    opacity 0.8s ease,
+    filter 0.8s ease;
+}
+.research-hero-image {
+  animation: researchHeroImageFloat 8s ease-in-out infinite;
+}
+
+@keyframes researchHeroImageFloat {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+
+}
+.research-hero > *:not(.research-hero-visual) {
+  position: relative;
+  z-index: 2;
+}
+@media (max-width: 1000px) {
+
+  .research-hero-visual {
+    right: -120px;
+    width: 450px;
+    height: 450px;
+  }
+
+  .research-hero-image {
+    width: 400px;
+    height: 400px;
+  }
+
+}
+
+@media (max-width: 700px) {
+
+  .research-hero-visual {
+    right: -160px;
+    top: 62%;
+
+    width: 400px;
+    height: 400px;
+
+    opacity: 0.45;
+  }
+
+  .research-hero-image {
+    width: 350px;
+    height: 350px;
+  }
+
+}
+/* RESEARCH HERO IMAGE LABEL */
+
+.research-hero-image-label {
+  position: absolute;
+
+  right: 35px;
+  bottom: 15px;
+
+  color: rgba(184, 228, 206, 0.65);
+
+  font-size: 8px;
+  letter-spacing: 3px;
+
+  white-space: nowrap;
+}
+@media (max-width: 700px) {
+
+  .research-hero-image-label {
+    right: 25px;
+    bottom: 5px;
+    font-size: 7px;
+  }
+
+}
+/* REMOVE IMAGE FROM HOME RESEARCH CARDS */
+
+.app .research-card {
+  background-image: none !important;
+}
+/* =========================================
+   HOME RESEARCH - MOBILE FIX
+========================================= */
+
+@media (max-width: 700px) {
+
+  .research {
+    overflow: hidden;
+  }
+
+  .research-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 50px;
+  }
+
+  .research-card {
+    width: 100%;
+    min-height: 380px;
+    padding: 28px;
+    transform: none !important;
+  }
+
+  .research-card h3 {
+    margin-top: 90px;
+    font-size: 28px;
+  }
+
+  .research-card p {
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 100%;
+  }
+
+  .research-icon {
+    right: 24px;
+    top: 24px;
+  }
+
+  /* Keep the card visible on touch screens */
+  .research-card:hover {
+    transform: none;
+    background: #0b1011;
+  }
+
+  .research-card:hover::before {
+    transform: scaleX(0);
+  }
+
+  .research-card:hover h3 {
+    color: inherit;
+  }
+
+  .research-card:hover .research-icon {
+    transform: none;
+  }
+}
+/* FINAL MOBILE RESEARCH FIX */
+
+@media (max-width: 700px) {
+
+  .research {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .research-heading {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 30px !important;
+    width: 100% !important;
+    margin-top: 45px;
+  }
+
+  .research-heading h2 {
+    width: 100%;
+    font-size: 52px;
+    letter-spacing: -3px;
+  }
+
+  .research-heading p {
+    width: 100%;
+    max-width: 100%;
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .research-grid {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    width: 100%;
+  }
+
+  .research-card {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+}
+/* MOBILE RESEARCH CARD - EXPLORE LINK FIX */
+
+@media (max-width: 700px) {
+
+  .research-card {
+    min-height: 0;
+    height: auto;
+    padding: 28px;
+    padding-bottom: 70px;
+  }
+
+  .research-card h3 {
+    margin-top: 90px;
+  }
+
+  .research-card p {
+    margin-top: 22px;
+    margin-bottom: 0;
+  }
+
+  .research-card a {
+    position: absolute;
+    left: 28px;
+    bottom: 25px;
+    margin: 0;
+  }
+
+}
+/* =========================================
+   FINAL MOBILE RESEARCH CARD LAYOUT
+========================================= */
+
+@media (max-width: 700px) {
+
+  .research-card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: 0 !important;
+    height: auto !important;
+    box-sizing: border-box;
+    padding: 28px !important;
+  }
+
+  .research-card h3 {
+    margin-top: 90px !important;
+    margin-bottom: 0;
+  }
+
+  .research-card p {
+    margin-top: 22px !important;
+    margin-bottom: 0 !important;
+  }
+
+  /* Move Explore into normal document flow */
+  .research-card a {
+    position: static !important;
+    display: inline-block;
+    width: fit-content;
+    margin-top: 25px !important;
+    margin-bottom: 0;
+  }
+
+}
+@media (max-width: 700px) {
+
+  .research-card {
+    min-height: 560px !important;
+    height: auto !important;
+    box-sizing: border-box;
+  }
+
+  .research-card a {
+    position: relative !important;
+    bottom: auto !important;
+    left: auto !important;
+    display: block !important;
+    margin-top: 35px !important;
+  }
+
+}
+/* =========================================
+   RESEARCH PAGE - MOBILE CARD FIX
+========================================= */
+
+@media (max-width: 700px) {
+
+  .research-area-card {
+    min-height: 0 !important;
+    height: auto !important;
+    padding: 30px !important;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+  }
+
+  .research-area-card h2 {
+    margin-top: 80px !important;
+    font-size: 30px !important;
+  }
+
+  .research-area-card p {
+    margin-top: 22px !important;
+    margin-bottom: 0 !important;
+  }
+
+  .research-area-card a {
+    position: static !important;
+    display: inline-block !important;
+    margin-top: 30px !important;
+    margin-bottom: 5px !important;
+  }
+
+}

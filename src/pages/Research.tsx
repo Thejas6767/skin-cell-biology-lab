@@ -60,7 +60,15 @@ function Research() {
           We explore the cellular mechanisms that shape the
           structure, function, and resilience of human skin.
         </p>
+<div className="research-hero-visual">
 
+  <div className="research-hero-image"></div>
+
+  <span className="research-hero-image-label">
+    SKIN / CELLULAR SCALE
+  </span>
+
+</div>
       </section>
 
 
@@ -166,8 +174,167 @@ function Research() {
   </div>
 
 </section>
+{/* RESEARCH APPROACHES */}
 
+<section className="research-approaches">
 
+  <div className="section-label">
+    RESEARCH APPROACHES
+  </div>
+
+  <div className="approaches-heading">
+    <h2>
+      How we study
+      <br />
+      <em>skin biology.</em>
+    </h2>
+
+    <p>
+      We combine cellular models, molecular approaches, and
+      advanced imaging to understand the mechanisms that
+      shape healthy skin.
+    </p>
+  </div>
+
+  <div className="approaches-grid">
+
+    <article className="approach-card">
+      <span>01</span>
+      <h3>Primary Cells</h3>
+      <p>
+        Studying skin cells in controlled experimental
+        systems to understand their behavior and function.
+      </p>
+    </article>
+
+    <article className="approach-card">
+      <span>02</span>
+      <h3>Organoid Models</h3>
+      <p>
+        Using three-dimensional cellular models to explore
+        tissue organization and skin development.
+      </p>
+    </article>
+
+    <article className="approach-card">
+      <span>03</span>
+      <h3>Cell Biology</h3>
+      <p>
+        Investigating cellular structures, communication,
+        and the processes that maintain skin function.
+      </p>
+    </article>
+
+    <article className="approach-card">
+      <span>04</span>
+      <h3>High-End Microscopy</h3>
+      <p>
+        Visualizing cells and intracellular structures to
+        reveal biological processes at high resolution.
+      </p>
+    </article>
+
+  </div>
+
+</section>
+{/* QUESTIONS WE ASK */}
+
+<section className="research-questions">
+
+  <div className="section-label">
+    QUESTIONS WE ASK
+  </div>
+
+  <div className="questions-intro">
+    <h2>
+      Looking beyond
+      <br />
+      the <em>surface.</em>
+    </h2>
+
+    <p>
+      Our research is guided by questions about how skin cells
+      communicate, organize themselves, and respond to changes
+      in their environment.
+    </p>
+  </div>
+
+  <div className="questions-list">
+
+    <div className="question-item">
+      <span>01</span>
+      <h3>
+        How do skin cells maintain
+        <br />
+        a functional barrier?
+      </h3>
+    </div>
+
+    <div className="question-item">
+      <span>02</span>
+      <h3>
+        How do intracellular organelles
+        <br />
+        support cellular function?
+      </h3>
+    </div>
+
+    <div className="question-item">
+      <span>03</span>
+      <h3>
+        How does skin respond to
+        <br />
+        cellular stress and damage?
+      </h3>
+    </div>
+
+    <div className="question-item">
+      <span>04</span>
+      <h3>
+        How do cells contribute to
+        <br />
+        skin regeneration?
+      </h3>
+    </div>
+
+  </div>
+
+</section>
+{/* SCIENTIFIC VISUAL */}
+
+<section className="research-science-visual">
+
+  <div className="science-visual-bg"></div>
+
+  <div className="science-visual-overlay"></div>
+
+  <div className="science-visual-content">
+
+    <span>04 / CELLULAR SCALE</span>
+
+    <h2>
+      Seeing biology
+      <br />
+      at the <em>cellular level.</em>
+    </h2>
+
+    <p>
+      Microscopy allows us to move beyond what can be seen
+      with the naked eye and examine the structures, dynamics,
+      and organization of individual skin cells.
+    </p>
+
+    <div className="science-visual-meta">
+      <span>CELLS</span>
+      <span>STRUCTURE</span>
+      <span>IMAGING</span>
+    </div>
+
+  </div>
+<div className="science-image-credit">
+  Image: Human keratinocytes · Wikimedia Commons · CC BY-SA 4.0
+</div>
+</section>
       {/* THE BIG QUESTION */}
 
 <section className="research-statement">
@@ -205,7 +372,28 @@ function Research() {
   </div>
 
 </section>
+{/* RESEARCH CTA */}
 
+<section className="research-final-cta">
+
+  <span>CONTINUE EXPLORING</span>
+
+  <h2>
+    Meet the
+    <br />
+    <em>lab.</em>
+  </h2>
+
+  <p>
+    Discover the people, ideas, and approaches behind
+    our research in skin cell biology.
+  </p>
+
+  <a href="/lab" className="research-cta-button">
+    EXPLORE THE LAB →
+  </a>
+
+</section>
     </main>
   );
   

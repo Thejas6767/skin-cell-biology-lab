@@ -198,10 +198,16 @@ transition: all 0.3s ease;
   }
 
   .nav-links.open {
-    opacity: 1;
-    visibility: visible;
-    transform: translateY(0);
-  }
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+
+  display: flex;
+  z-index: 1001;
+}
+.nav-links {
+  z-index: 1001;
+}
 
   .nav-links a {
     width: 100%;
