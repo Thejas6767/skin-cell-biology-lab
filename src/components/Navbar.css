@@ -226,3 +226,12 @@ transition: all 0.3s ease;
     transform: translateY(-6px) rotate(-45deg);
   }
 }
+/* PREMIUM ACTIVE NAVIGATION */
+
+.nav-links a.active {
+  color: #b8e4ce;
+}
+
+.nav-links a.active::after {
+  width: 100%;
+}

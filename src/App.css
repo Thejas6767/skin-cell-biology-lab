@@ -2618,3 +2618,490 @@ footer span:hover {
     pointer-events: none;
   }
 }
+/* =========================================
+   PREMIUM HERO SCROLL INDICATOR
+   ========================================= */
+
+.scroll-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+
+  color: rgba(235, 245, 240, 0.55);
+
+  font-size: 9px;
+  letter-spacing: 3px;
+
+  animation: scrollFloat 2.5s ease-in-out infinite;
+}
+
+.scroll-line {
+  width: 1px;
+  height: 35px;
+
+  background: #b8e4ce;
+
+  transform-origin: top;
+  animation: scrollLine 2.5s ease-in-out infinite;
+}
+
+@keyframes scrollFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(6px);
+  }
+}
+
+@keyframes scrollLine {
+  0%,
+  100% {
+    transform: scaleY(0.5);
+    opacity: 0.4;
+  }
+
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+/* =========================================
+   PREMIUM RESEARCH SCROLL REVEAL
+   ========================================= */
+
+.research-reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition:
+    opacity 1s ease,
+    transform 1s ease;
+}
+
+.research-reveal.research-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* PREMIUM RESEARCH STAGGER */
+
+.research-stagger {
+  opacity: 0;
+  transform: translateY(25px);
+}
+
+.research-visible .research-stagger {
+  animation: researchStagger 0.8s ease forwards;
+}
+
+.research-visible .research-stagger:nth-child(1) {
+  animation-delay: 0.15s;
+}
+
+.research-visible .research-stagger:nth-child(2) {
+  animation-delay: 0.3s;
+}
+
+.research-visible .research-stagger:nth-child(3) {
+  animation-delay: 0.45s;
+}
+
+@keyframes researchStagger {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* =========================================
+   PREMIUM SCIENCE STATEMENT
+   ========================================= */
+
+.science {
+  position: relative;
+  overflow: hidden;
+}
+
+.science h2 {
+  transition:
+    transform 0.8s ease,
+    letter-spacing 0.8s ease;
+}
+
+.science h2:hover {
+  transform: translateX(8px);
+  letter-spacing: -1px;
+}
+
+.science p {
+  transition:
+    opacity 0.5s ease,
+    transform 0.5s ease;
+}
+
+.science:hover p {
+  opacity: 0.85;
+  transform: translateX(4px);
+}
+
+.science::before {
+  content: "";
+  position: absolute;
+
+  width: 420px;
+  height: 420px;
+
+  right: -180px;
+  top: 50%;
+  
+  border: 1px solid rgba(184, 228, 206, 0.08);
+  border-radius: 50%;
+
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.science::after {
+  content: "";
+  position: absolute;
+
+  width: 260px;
+  height: 260px;
+
+  right: -100px;
+  top: 50%;
+
+  border: 1px solid rgba(184, 228, 206, 0.05);
+  border-radius: 50%;
+
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+/* =========================================
+   PREMIUM JOIN LAB CTA
+   ========================================= */
+
+.join {
+  position: relative;
+  overflow: hidden;
+}
+
+.join-content {
+  position: relative;
+  z-index: 2;
+}
+
+.join .btn-primary {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.join .btn-primary::before {
+  content: "";
+
+  position: absolute;
+  top: 0;
+  left: -120%;
+
+  width: 80%;
+  height: 100%;
+
+  background: rgba(255, 255, 255, 0.18);
+
+  transform: skewX(-20deg);
+
+  transition: left 0.6s ease;
+  pointer-events: none;
+}
+
+.join .btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(184, 228, 206, 0.12);
+}
+
+.join .btn-primary:hover::before {
+  left: 130%;
+}
+/* =========================================
+   PREMIUM CONTACT DETAILS
+   ========================================= */
+
+.contact-info a {
+  position: relative;
+  display: inline-block;
+
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.contact-info a::after {
+  content: "";
+
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+
+  width: 0;
+  height: 1px;
+
+  background: #b8e4ce;
+
+  transition: width 0.4s ease;
+}
+
+.contact-info a:hover {
+  color: #b8e4ce;
+  transform: translateX(4px);
+}
+
+.contact-info a:hover::after {
+  width: 100%;
+}
+/* =========================================
+   PREMIUM FOOTER
+   ========================================= */
+
+footer {
+  position: relative;
+  overflow: hidden;
+
+  border-top: 1px solid rgba(184, 228, 206, 0.1);
+
+  transition:
+    border-color 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+footer:hover {
+  border-top-color: rgba(184, 228, 206, 0.25);
+
+  box-shadow:
+    0 -10px 40px rgba(184, 228, 206, 0.03);
+}
+
+footer > div {
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+footer:hover > div {
+  color: #b8e4ce;
+  transform: translateX(3px);
+}
+/* =========================================
+   PREMIUM PAGE TRANSITION
+   ========================================= */
+
+.app {
+  animation: pageFadeIn 0.7s ease-out both;
+}
+
+@keyframes pageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* =========================================
+   PREMIUM RESEARCH NUMBER EFFECT
+   ========================================= */
+
+.research-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.research-number {
+  transition:
+    color 0.4s ease,
+    transform 0.4s ease;
+}
+
+.research-card:hover .research-number {
+  color: #b8e4ce;
+  transform: translateX(6px);
+}
+/* =========================================
+   PREMIUM RESEARCH ICON EFFECT
+   ========================================= */
+
+.research-icon {
+  transition:
+    transform 0.5s ease,
+    opacity 0.5s ease;
+}
+
+.research-card:hover .research-icon {
+  transform: rotate(12deg) scale(1.12);
+  opacity: 1;
+}
+/* =========================================
+   PREMIUM HERO CELL FLOAT
+   ========================================= */
+
+.hero-cell-image {
+  animation: heroCellFloat 6s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes heroCellFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+/* =========================================
+   PREMIUM HERO CELL GLOW
+   ========================================= */
+
+.hero-cell-image {
+  filter: drop-shadow(0 0 18px rgba(184, 228, 206, 0.12));
+  transition: filter 0.5s ease;
+  animation:
+    heroCellFloat 6s ease-in-out infinite,
+    heroCellGlow 4s ease-in-out infinite;
+}
+
+@keyframes heroCellGlow {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 18px rgba(184, 228, 206, 0.10));
+  }
+
+  50% {
+    filter: drop-shadow(0 0 30px rgba(184, 228, 206, 0.20));
+  }
+}
+
+.hero-cell-image:hover {
+  filter: drop-shadow(0 0 38px rgba(184, 228, 206, 0.28));
+}
+/* =========================================
+   PREMIUM HERO TEXT ENTRANCE
+   ========================================= */
+
+.hero-content .hero-label,
+.hero-content h1,
+.hero-content p,
+.hero-content .hero-buttons {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: heroTextEnter 0.8s ease-out forwards;
+}
+
+.hero-content .hero-label {
+  animation-delay: 0.15s;
+}
+
+.hero-content h1 {
+  animation-delay: 0.3s;
+}
+
+.hero-content p {
+  animation-delay: 0.45s;
+}
+
+.hero-content .hero-buttons {
+  animation-delay: 0.6s;
+}
+
+@keyframes heroTextEnter {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* =========================================
+   PREMIUM HERO BUTTONS
+   ========================================= */
+
+.hero-buttons .btn {
+  position: relative;
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.hero-buttons .btn:hover {
+  transform: translateY(-4px);
+}
+
+.hero-buttons .btn-primary:hover {
+  box-shadow: 0 12px 28px rgba(184, 228, 206, 0.16);
+}
+
+.hero-buttons .btn-outline:hover {
+  box-shadow: 0 10px 24px rgba(184, 228, 206, 0.08);
+}
+/* =========================================
+   PREMIUM RESEARCH HEADING ACCENT
+   ========================================= */
+
+.research-heading h2 em {
+  position: relative;
+  display: inline-block;
+  color: #b8e4ce;
+}
+
+.research-heading h2 em::after {
+  content: "";
+
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+
+  width: 45px;
+  height: 1px;
+
+  background: #b8e4ce;
+
+  transform: scaleX(0);
+  transform-origin: left;
+
+  transition: transform 0.5s ease;
+}
+
+.research-heading:hover h2 em::after {
+  transform: scaleX(1);
+}
+/* =========================================
+   PREMIUM RESEARCH CARD DEPTH
+   ========================================= */
+
+.research-card {
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease,
+    border-color 0.4s ease;
+}
+
+.research-card:hover {
+  transform: translateY(-6px);
+  box-shadow:
+    0 18px 45px rgba(0, 0, 0, 0.18);
+}

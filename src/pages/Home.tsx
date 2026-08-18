@@ -1,8 +1,33 @@
 import { Helmet } from "react-helmet-async";
 import "../App.css";
 import heroImage from "../assets/skin-cell.png";
-
+import { useEffect, useRef } from "react";
 function Home() {
+    const researchRef = useRef<HTMLElement | null>(null);
+  
+
+  useEffect(() => {
+    const section = researchRef.current;
+
+    if (!section) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          section.classList.add("research-visible");
+          observer.disconnect();
+        }
+      },
+      {
+        threshold: 0.15,
+      }
+    );
+
+    observer.observe(section);
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
     
     <div className="app">
@@ -44,51 +69,7 @@ function Home() {
     content="https://sarmisthamahanty.in/"
   />
 </Helmet>
-      {/* NAVBAR */}
-
-      <nav className="navbar">
-
-        <div className="logo">
-
-         
-          <div className="logo-name">
-            <strong>SKIN CELL</strong>
-            <span>BIOLOGY LAB</span>
-          </div>
-
-        </div>
-
-
-        <div className="nav-links">
-
-          <a href="/research">Research</a>
-
-          <a href="/publications">
-            Publications
-          </a>
-
-         <a href="/lab">
-            Lab
-          </a>
-          <a href="/memories">
-  Memories
-</a>
-<a href="/blog-post">
-  Blog Posts
-</a>
-         <a href="/join">
-            Join Us
-          </a>
-
-          <a href="#contact">
-            Contact
-          </a>
-
-        </div>
-
-      </nav>
-
-
+     
       {/* HERO */}
 
       <section className="hero">
@@ -129,8 +110,7 @@ function Home() {
   Explore Our Research →
 </a>
 
-
-            <a
+          <a
               href="#join"
               className="btn btn-outline"
             >
@@ -160,17 +140,16 @@ function Home() {
 
 
         <div className="scroll-text">
-
-          SCROLL TO EXPLORE
-
-        </div>
+  <span>SCROLL TO EXPLORE</span>
+  <div className="scroll-line"></div>
+</div>
 
       </section>
 
 
       {/* QUESTIONS */}
 
-      <section className="questions">
+<section className="questions">
 
         <div className="section-label">
           01 / THE QUESTIONS
@@ -210,16 +189,17 @@ function Home() {
       {/* RESEARCH */}
 
       <section
-        className="research"
-        id="research"
-      >
+  ref={researchRef}
+  className="research research-reveal"
+  id="research"
+>
 
         <div className="section-label">
           02 / RESEARCH
         </div>
 
 
-        <div className="research-heading">
+        <div className="research-heading research-stagger">
 
           <h2>
 
@@ -248,7 +228,7 @@ function Home() {
 
           {/* RESEARCH 01 */}
 
-          <article className="research-card">
+          <article className="research-card research-stagger">
 
             <div className="research-number">
               01
@@ -287,7 +267,7 @@ function Home() {
 
           {/* RESEARCH 02 */}
 
-          <article className="research-card">
+          <article className="research-card research-stagger">
 
             <div className="research-number">
               02
@@ -324,7 +304,7 @@ function Home() {
 
           {/* RESEARCH 03 */}
 
-          <article className="research-card">
+          <article className="research-card research-stagger">
 
             <div className="research-number">
               03

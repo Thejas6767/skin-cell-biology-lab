@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { NavLink } from "react-router-dom";
 import "./Navbar.css";
 
 function Navbar() {
@@ -31,29 +31,29 @@ function Navbar() {
 
       <div className={`nav-links ${menuOpen ? "open" : ""}`}>
 
-        <Link to="/research" onClick={closeMenu}>
+        <NavLink to="/research" onClick={closeMenu}>
           Research
-        </Link>
+        </NavLink>
 
-        <Link to="/publications" onClick={closeMenu}>
+        <NavLink to="/publications" onClick={closeMenu}>
           Publications
-        </Link>
+        </NavLink>
 
-        <Link to="/lab" onClick={closeMenu}>
+        <NavLink to="/lab" onClick={closeMenu}>
           Lab
-        </Link>
+        </NavLink>
 
-        <Link to="/memories" onClick={closeMenu}>
+        <NavLink to="/memories" onClick={closeMenu}>
           Memories
-        </Link>
+        </NavLink>
 
-        <Link to="/blog-post" onClick={closeMenu}>
+        <NavLink to="/blog-post" onClick={closeMenu}>
           Blog Posts
-        </Link>
+        </NavLink>
 
-        <Link to="/join" onClick={closeMenu}>
+        <NavLink to="/join" onClick={closeMenu}>
           Join Us
-        </Link>
+        </NavLink>
 
         <a href="/#contact" onClick={closeMenu}>
           Contact
