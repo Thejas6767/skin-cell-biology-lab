@@ -1,7 +1,12 @@
+import { useState } from "react";
 import "./BlogPostWomenScience.css";
 import blog3Image from "../assets/blog/3.jpg";
 
 function BlogPostWomenScience() {
+    const [comment, setComment] = useState("");
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [website, setWebsite] = useState("");
   return (
     <main className="women-science-page">
 
@@ -72,24 +77,40 @@ function BlogPostWomenScience() {
   <div className="women-comment-form">
 
     <label>
-      Comment *
-      <textarea rows={6}></textarea>
-    </label>
+  Comment *
+  <textarea
+    rows={6}
+    value={comment}
+    onChange={(e) => setComment(e.target.value)}
+  ></textarea>
+</label>
 
     <label>
-      Name *
-      <input type="text" />
-    </label>
+  Name *
+  <input
+    type="text"
+    value={name}
+    onChange={(e) => setName(e.target.value)}
+  />
+</label>
 
     <label>
-      Email *
-      <input type="email" />
-    </label>
+  Email *
+  <input
+    type="email"
+    value={email}
+    onChange={(e) => setEmail(e.target.value)}
+  />
+</label>
 
-    <label>
-      Website
-      <input type="text" />
-    </label>
+   <label>
+  Website
+  <input
+    type="text"
+    value={website}
+    onChange={(e) => setWebsite(e.target.value)}
+  />
+</label>
 
     <label className="women-comment-checkbox">
       <input type="checkbox" />
@@ -97,9 +118,33 @@ function BlogPostWomenScience() {
       comment.
     </label>
 
-    <button type="button">
-      Post Comment
-    </button>
+    <button
+  type="button"
+  onClick={() => {
+    if (!comment.trim() || !name.trim() || !email.trim()) {
+      alert("Please fill in the required fields.");
+      return;
+    }
+
+    const subject = encodeURIComponent(
+      `Comment on "Why Should Young Women Consider a Career in Science?" from ${name}`
+    );
+
+    const body = encodeURIComponent(
+      `Name: ${name}
+Email: ${email}
+Website: ${website || "Not provided"}
+
+Comment:
+${comment}`
+    );
+
+    window.location.href =
+      `mailto:smahanty@ggn.amity.edu?subject=${subject}&body=${body}`;
+  }}
+>
+  Post Comment
+</button>
 
   </div>
 

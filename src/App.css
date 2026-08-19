@@ -1064,11 +1064,9 @@ footer span {
   }
 
 
-  .research-grid {
-
-    grid-template-columns: 1fr;
-
-  }
+ .research-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
 
 
   footer {
@@ -1432,7 +1430,7 @@ footer span {
   }
 
   .research-area-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .research-area-card {
@@ -3850,7 +3848,7 @@ footer:hover > div {
 
   .research-grid {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
     gap: 16px;
     margin-top: 50px;
   }
@@ -3928,7 +3926,7 @@ footer:hover > div {
 
   .research-grid {
     display: grid !important;
-    grid-template-columns: 1fr !important;
+    grid-template-columns: repeat(2, 1fr) !important;
     width: 100%;
   }
 
@@ -4051,4 +4049,9 @@ footer:hover > div {
     margin-bottom: 5px !important;
   }
 
+}
+/* Remove arrows from Lab Opportunities */
+
+.lab-opportunity a {
+  display: none !important;
 }

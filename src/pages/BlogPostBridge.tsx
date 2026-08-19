@@ -1,6 +1,11 @@
+import { useState } from "react";
 import "./BlogPostBridge.css";
 
 function BlogPostBridge() {
+    const [comment, setComment] = useState("");
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [website, setWebsite] = useState("");
   return (
     <main className="blog-bridge-page">
 
@@ -87,25 +92,41 @@ function BlogPostBridge() {
 
             <div className="comment-form">
 
-              <label>
-                Name *
-                <input type="text" />
-              </label>
+             <label>
+  Name *
+  <input
+    type="text"
+    value={name}
+    onChange={(e) => setName(e.target.value)}
+  />
+</label>
 
-              <label>
-                Email *
-                <input type="email" />
-              </label>
+            <label>
+  Email *
+  <input
+    type="email"
+    value={email}
+    onChange={(e) => setEmail(e.target.value)}
+  />
+</label>
 
-              <label>
-                Website
-                <input type="text" />
-              </label>
+           <label>
+  Website
+  <input
+    type="text"
+    value={website}
+    onChange={(e) => setWebsite(e.target.value)}
+  />
+</label>
 
-              <label>
-                Comment *
-                <textarea rows={6}></textarea>
-              </label>
+             <label>
+  Comment *
+  <textarea
+    rows={6}
+    value={comment}
+    onChange={(e) => setComment(e.target.value)}
+  ></textarea>
+</label>
 
               <label className="comment-checkbox">
                 <input type="checkbox" />
@@ -113,9 +134,33 @@ function BlogPostBridge() {
                 time I comment.
               </label>
 
-              <button type="button">
-                Post Comment
-              </button>
+              <button
+  type="button"
+  onClick={() => {
+    if (!comment.trim() || !name.trim() || !email.trim()) {
+      alert("Please fill in the required fields.");
+      return;
+    }
+
+    const subject = encodeURIComponent(
+      `Comment on "To bridge the gap between basic and medical science" from ${name}`
+    );
+
+    const body = encodeURIComponent(
+      `Name: ${name}
+Email: ${email}
+Website: ${website || "Not provided"}
+
+Comment:
+${comment}`
+    );
+
+    window.location.href =
+      `mailto:smahanty@ggn.amity.edu?subject=${subject}&body=${body}`;
+  }}
+>
+  Post Comment
+</button>
 
             </div>
 

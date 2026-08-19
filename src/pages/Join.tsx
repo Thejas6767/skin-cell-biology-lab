@@ -93,9 +93,7 @@ function Join() {
                   </p>
                 </div>
 
-                <div className="position-arrow">
-                  ↗
-                </div>
+                
 
               </article>
 

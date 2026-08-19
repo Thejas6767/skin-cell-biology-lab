@@ -30,7 +30,9 @@ function Navbar() {
       </button>
 
       <div className={`nav-links ${menuOpen ? "open" : ""}`}>
-
+<NavLink to="/" onClick={closeMenu}>
+    Home
+  </NavLink>
         <NavLink to="/research" onClick={closeMenu}>
           Research
         </NavLink>

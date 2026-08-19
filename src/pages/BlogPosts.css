@@ -160,3 +160,12 @@
 .blog-read-more:hover {
   opacity: 0.6;
 }
+/* Space between email and Read Article */
+
+.blog-author {
+  margin-right: 35px;
+}
+
+.blog-read-more {
+  margin-left: 20px;
+}

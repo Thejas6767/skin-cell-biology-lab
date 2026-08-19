@@ -477,8 +477,7 @@
 
 
   .values-grid {
-    grid-template-columns: 1fr;
-  }
+grid-template-columns: repeat(2, 1fr);  }
 
 
   .scale-line {
@@ -2255,7 +2254,7 @@
 @media (max-width: 700px) {
 
   .research-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .research-card {
@@ -2264,8 +2263,8 @@
   }
 
   .research-card:nth-child(odd) {
-    border-right: none;
-  }
+  border-right: 1px solid rgba(184, 228, 206, 0.2);
+}
 
 }
 /* =========================================

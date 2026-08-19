@@ -237,10 +237,6 @@ function Home() {
             </div>
 
 
-            <div className="research-icon">
-              ◉
-            </div>
-
 
             <h3>
 
@@ -276,11 +272,6 @@ function Home() {
             </div>
 
 
-            <div className="research-icon">
-              ◌
-            </div>
-
-
             <h3>
 
               Regulation of
@@ -313,9 +304,6 @@ function Home() {
             </div>
 
 
-            <div className="research-icon">
-              ◎
-            </div>
 
 
             <h3>

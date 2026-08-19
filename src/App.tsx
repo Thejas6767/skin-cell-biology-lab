@@ -1,6 +1,6 @@
 import Navbar from "./components/Navbar";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-
+import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
+import { useEffect } from "react";
 import Home from "./pages/Home";
 import Research from "./pages/Research";
 import Publications from "./pages/Publications";
@@ -15,13 +15,24 @@ import BlogPostSkin from "./pages/BlogPostSkin";
 import BlogPostGender from "./pages/BlogPostGender";
 import BlogPostWomenScience from "./pages/BlogPostWomenScience";
 import BlogPostBridge from "./pages/BlogPostBridge";
+function ScrollToTop() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
+  return null;
+}
 function App() {
-  return (
-   <BrowserRouter>
+return (
+  <BrowserRouter>
 
-  <Navbar />
+    <ScrollToTop />
 
-  <Routes>
+    <Navbar />
+
+    <Routes>
 
         <Route
           path="/"
